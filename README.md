@@ -2,6 +2,25 @@
 
 Windows 本地专注助手。Python 后端读取当前活动窗口，React + Material UI v7 前端展示会话状态，DeepSeek `deepseek-v4-flash` 负责判断窗口内容是否与当前目标相关。
 
+<p align="center">
+  <img src="docs/images/focus-overview-dark.png" alt="AI Focus Assistant 专注会话界面" width="100%">
+</p>
+
+## 界面预览
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/settings-dark.png" alt="AI Focus Assistant 深色设置界面">
+      <br><sub>深色模式</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/settings-light.png" alt="AI Focus Assistant 浅色设置界面">
+      <br><sub>浅色模式</sub>
+    </td>
+  </tr>
+</table>
+
 ## 运行
 
 直接双击：
