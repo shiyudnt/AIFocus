@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.npm-cache/
+frontend/node_modules/
+.focus-assistant-data/
+.agents/
+artifacts/
+build/
+dist/
+credentials.dat
+settings.json
+history.jsonl
+.env
+.env.*
